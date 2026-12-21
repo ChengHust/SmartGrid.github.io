@@ -100,6 +100,18 @@
         #events h2 {
             color: #FF8C00;
         }
+        #events a { color: #8fcdff; overflow-wrap: anywhere; }
+        #events li { line-height: 1.45; }
+        #events li + li { margin-top: 1em; }
+        @media (max-width: 760px) {
+            .wrapper { max-width: 100%; }
+            header { padding: 16px; }
+            header img { position: relative; inset: auto; width: 105px; }
+            .glow-text { font-size: 1.5em; margin: 12px 0 0; }
+            nav { display: grid; grid-template-columns: repeat(3, 1fr); padding: 8px; }
+            nav a { font-size: 1em; margin: 0; padding: 12px 0; }
+            #events ul { padding-left: 1.15em; }
+        }
         /* TBA message styling */
         .tba {
             font-size: 1.2em;
@@ -126,6 +138,14 @@
             <section id="events">
                 <h2>Events</h2>
                 <ul>
+                    <li>
+                        <b>IEEE CEC 2027 special session</b> &mdash;
+                        <a href="https://www.chenghehust.com/events/cec2027-lsmop/">Evolutionary Large-Scale Multi-Objective Optimization and Its Application</a>
+                        welcomes submissions on smart grids, electrical metrology and other engineering applications.
+                        The conference will take place in Edinburgh, Scotland, UK, 25&ndash;28 July 2027.
+                        <br>
+                        Full papers are due <time datetime="2027-02-28">28 February 2027</time>.
+                    </li>
                     <li>
                         <b>DOCS 2026 EvoPINN Competition:</b> We are organizing the
                         <a href="https://www.docs2026.com/EvoPINNCompetition.html" target="_blank" rel="noopener noreferrer">DOCS 2026 EvoPINN Competition</a>,
