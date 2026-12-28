@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IEEE CIS Task Force - Events</title>
+    <meta name="description" content="IEEE CEC 2027 in Edinburgh. Submit a special session paper by 28 February 2027 or try the 12 EvoPINNs practice tasks. Browse previous Task Force events.">
+    <title>Events | IEEE CIS Task Force on Smart Grid</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -103,22 +104,8 @@
         #events a { color: #8fcdff; overflow-wrap: anywhere; }
         #events li { line-height: 1.45; }
         #events li + li { margin-top: 1em; }
-        @media (max-width: 760px) {
-            .wrapper { max-width: 100%; }
-            header { padding: 16px; }
-            header img { position: relative; inset: auto; width: 105px; }
-            .glow-text { font-size: 1.5em; margin: 12px 0 0; }
-            nav { display: grid; grid-template-columns: repeat(3, 1fr); padding: 8px; }
-            nav a { font-size: 1em; margin: 0; padding: 12px 0; }
-            #events ul { padding-left: 1.15em; }
-        }
-        /* TBA message styling */
-        .tba {
-            font-size: 1.2em;
-            margin-top: 1em;
-            color: #FFA500; /* slight orange tint */
-        }
     </style>
+    <link rel="stylesheet" href="cec2027.css">
 </head>
 <body>
     <div class="wrapper">
@@ -130,35 +117,49 @@
             <a href="index.html">Home</a>
             <a href="mission.html">Mission</a>
             <a href="interests.html">Interests</a>
-            <a href="events.html">Events</a>
+            <a href="events.html" aria-current="page">Events</a>
             <a href="leadership.html">Leadership</a>
             <a href="members.html">Members</a>
         </nav>
         <div class="container fade-in">
             <section id="events">
-                <h2>Events</h2>
+                <h2 id="cec2027">Upcoming events</h2>
+                <div class="cec">
+                    <p class="meeting"><a href="https://ieeecec.org/2027/">IEEE CEC 2027</a> <span>Edinburgh, Scotland, UK</span> <span><time datetime="2027-07-25">25</time>&ndash;<time datetime="2027-07-28">28 July 2027</time></span></p>
+                    <div class="cec-grid">
+                        <article id="lsmop">
+                            <p class="kicker">Special session</p>
+                            <h3 class="topic">Evolutionary Large-Scale Multi-Objective Optimization and Its Application</h3>
+                            <p class="status">Full papers due <time datetime="2027-02-28">28 February 2027</time></p>
+                            <p>We welcome work on large-scale multi-objective optimization, including applications in smart grids, electrical metrology and industrial sensing.</p>
+                            <p>Select the session title under <strong>Research Topics</strong> in EDAS. Upload an anonymized paper of up to 8 pages, including references.</p>
+                            <div class="actions">
+                                <a href="https://www.chenghehust.com/events/cec2027-lsmop/">Call for papers</a>
+                                <a href="https://edas.info/N35695">Submit via EDAS</a>
+                            </div>
+                        </article>
+                        <article id="evopinns">
+                            <p class="kicker">Competition</p>
+                            <h3 class="topic">EvoPINNs: Evolutionary Large-Scale Multi-Objective Optimization for PINN Training</h3>
+                            <p class="status">Accepted &middot; Practice code available</p>
+                            <p>Train physics-informed neural networks using only loss values. Compare algorithms on 12 black-box tasks with the MATLAB and PlatEMO practice kit.</p>
+                            <p>Dates and scoring rules are provisional. <strong>Entries are not yet open.</strong> Practice results do not count as entries.</p>
+                            <div class="actions">
+                                <a href="https://www.chenghehust.com/events/cec2027-evopinns/">Competition guide</a>
+                                <a href="https://github.com/ChengHust/EvoPINNs-CEC2027">Code on GitHub</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <h2>Past events</h2>
                 <ul>
                     <li>
-                        <b>Proposed IEEE CEC 2027 competition</b> &mdash;
-                        <a href="https://www.chenghehust.com/events/cec2027-evopinns/">EvoPINNs</a>
-                        challenges teams to train physics-informed neural networks using only black-box loss evaluations.
-                        Preview the 12 tasks and proposed scoring rules. Dates are provisional and entries are not yet open.
-                    </li>
-                    <li>
-                        <b>IEEE CEC 2027 special session</b> &mdash;
-                        <a href="https://www.chenghehust.com/events/cec2027-lsmop/">Evolutionary Large-Scale Multi-Objective Optimization and Its Application</a>
-                        welcomes submissions on smart grids, electrical metrology and other engineering applications.
-                        The conference will take place in Edinburgh, Scotland, UK, 25&ndash;28 July 2027.
-                        <br>
-                        Full papers are due <time datetime="2027-02-28">28 February 2027</time>.
-                    </li>
-                    <li>
-                        <b>DOCS 2026 EvoPINN Competition:</b> We are organizing the
+                        <b>DOCS 2026</b> &mdash; The
                         <a href="https://www.docs2026.com/EvoPINNCompetition.html" target="_blank" rel="noopener noreferrer">DOCS 2026 EvoPINN Competition</a>,
-                        focusing on large-scale multiobjective optimization for physics-informed neural network training. The competition repository is available at
+                        focused on large-scale multiobjective optimization for physics-informed neural network training. The competition repository is available at
                         <a href="https://github.com/ChengHust/IEEE-CEC-Large-scale-Competition" target="_blank" rel="noopener noreferrer">ChengHust/IEEE-CEC-Large-scale-Competition</a>.
                         <br>
-                        Competition Deadline: July 27, 2026.
+                        Competition deadline: <time datetime="2026-07-27">27 July 2026</time>.
                     </li>
                     <li>
                         <b>May 19, 2026:</b> Dr Cheng He was invited as an expert speaker at the
@@ -204,8 +205,6 @@
                         Deadline for manuscript submissions: 20 October 2025.
                     </li>
                 </ul>
-                
-<!--                 <p class="tba">Exciting updates are on the way! Stay tuned for the official announcement.</p> -->
             </section>
         </div>
         <footer>
